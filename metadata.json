@@ -1,0 +1,6 @@
+{
+  "name": "CutMind",
+  "description": "محرر فيديو احترافي بالذكاء الاصطناعي للمونتاج التلقائي والمؤثرات البصرية والسمعية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">CutMind</string>
+    <string name="studio_tagline">استوديو المونتاج الذكي</string>
+    <string name="studio_subtitle">ارسل الفيديو واكتب طلبك.. والذكاء الاصطناعي يمنتجلك كل حاجة باحترافية كاب كات</string>
+    <string name="pick_video_cta">اختر فيديو للمونتاج</string>
+    <string name="record_video_cta">تصوير فيديو جديد</string>
+    <string name="demo_video_cta">إنشاء فيديو تجريبي سريع</string>
+    <string name="ai_prompt_placeholder">مثال: قص الأجزاء الصامتة، ضيف تلوين سينمائي، ترجمة تلقائية، ومؤثرات صوتية وبصرية حماسية...</string>
+    <string name="ai_magic_apply">تنفيذ بالذكاء الاصطناعي</string>
+    <string name="export_video_cta">تصدير الفيديو MP4</string>
+    <string name="share_video_cta">مشاركة الفيديو</string>
+    <string name="save_gallery_cta">حفظ في الاستوديو</string>
+    <string name="back_to_home">العودة للاستوديو</string>
+    <string name="tab_ai_director">المخرج الذكي</string>
+    <string name="tab_vfx">مؤثرات بصرية</string>
+    <string name="tab_sfx">صوت ومؤثرات</string>
+    <string name="tab_captions">ترجمة وكابشن</string>
+    <string name="tab_speed_trim">سرعة وقص</string>
+</resources>
